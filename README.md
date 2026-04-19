@@ -1,12 +1,15 @@
-﻿# Retail Sales Forecasting & Inventory Optimization System
+# Retail Sales Forecasting & Inventory Optimization System
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
 ![XGBoost](https://img.shields.io/badge/XGBoost-Forecasting-green)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## Demo GIF
-![Demo](docs/demo.gif)
+## 🎥 Demo Video
+
+[![Watch Demo](https://img.youtube.com/vi/AulZoISZDH4/0.jpg)](https://youtu.be/AulZoISZDH4)
+
+👉 **Click the image above to watch the full demo**
 
 ## Architecture
 ```text
@@ -55,11 +58,29 @@ streamlit run app/dashboard.py
 ```
 
 ## Screenshots
-- `docs/overview.png`
-- `docs/forecasting.png`
-- `docs/inventory.png`
-- `docs/store_analytics.png`
-- `docs/eda.png`
+
+### Overview
+![Overview](images/overview.png)
+
+### Forecasting
+![Forecasting](images/forecasting.png)
+
+### Inventory
+![Inventory](images/Inventory_opt.png)
+
+### Store Analytics
+![Store Analytics](images/STORE_ANALYTICS.png)
+
+### EDA
+![EDA](images/EDA.png)
+
+## Outputs
+
+- **Forecasts Data**: `outputs/forecasts.csv`
+- **Reorder Recommendations**: `outputs/reorder_recommendations.csv`
+- **Model Metrics**: `outputs/model_metrics.csv`
+- **Saved Model**: `models/best_model.pkl`
+- **Interactive UI**: Dashboard accessible locally via Streamlit.
 
 ## Tech Stack
 | Layer | Tools |
